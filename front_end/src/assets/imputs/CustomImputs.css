@@ -1,0 +1,54 @@
+.input-wrapper {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  border-bottom: 1.5px solid rgba(255, 255, 255, 0.85);
+  padding-bottom: 10px;
+}
+
+.input-img {
+  width: 20px;
+  height: 20px;
+  object-fit: contain;
+}
+
+.input-wrapper input {
+  width: 100%;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: #ffffff;
+  font-size: 1rem;
+}
+
+.input-wrapper input::placeholder {
+  color: rgba(255, 255, 255, 0.85);
+}
+.input-wrapper {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  border-bottom: 1.5px solid rgba(255, 255, 255, 0.85);
+  padding-bottom: 10px;
+}
+
+.input-img {
+  width: 20px;
+  height: 20px;
+  object-fit: contain;
+}
+
+.input-wrapper input {
+  width: 100%;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: #ffffff;
+  font-size: 1rem;
+}
+
+.input-wrapper input::placeholder {
+  color: rgba(255, 255, 255, 0.85);
+}
