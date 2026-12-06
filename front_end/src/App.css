@@ -1,0 +1,400 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  width: 100%;
+  background-color: #ffffff;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+.app-shell {
+  width: 100%;
+  min-height: 100vh;
+}
+
+.top-header {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 1.2% 4%;
+  background-color: #2b4ed6;
+  color: #ffffff;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.brand-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+.brand-vlog-img {
+  height: 32px;
+  width: auto;
+}
+
+.brand-logo-img {
+  height: 36px;
+  width: auto;
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+
+.header-link {
+  background: transparent;
+  border: none;
+  color: #ffffff;
+  font-size: 1.15rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.main-area {
+  width: 92%;
+  margin: 3% auto;
+}
+
+.auth-stage {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.blue-card {
+  width: 48%;
+  min-width: 310px;
+  background-color: #2b4ed6;
+  color: #ffffff;
+  border-radius: 25px;
+  padding: 4% 5%;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+  text-align: center;
+}
+
+.wide-card {
+  width: 85%;
+  min-width: 310px;
+  margin: 0 auto;
+}
+
+.stack-form {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  margin-top: 6%;
+}
+
+.field-row {
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 3%;
+  border-bottom: 1.5px solid rgba(255, 255, 255, 0.85);
+}
+
+.field-icon {
+  width: 5%;
+  min-width: 18px;
+  max-width: 22px;
+  height: auto;
+  flex-shrink: 0;
+}
+
+.field-row input {
+  flex: 1;
+  width: auto;
+  border-bottom: none;
+  padding: 12px 4px;
+}
+
+.stack-form input,
+.stack-form select,
+.stack-form textarea {
+  width: 100%;
+  padding: 12px 8px;
+  background: transparent;
+  border: none;
+  border-bottom: 1.5px solid rgba(255, 255, 255, 0.85);
+  color: #ffffff;
+  font-size: 1rem;
+  outline: none;
+}
+
+.stack-form input::placeholder,
+.stack-form textarea::placeholder {
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.stack-form select option {
+  color: #111827;
+}
+
+.dark-btn {
+  width: 65%;
+  margin: 4% auto 0 auto;
+  background-color: #2b2b2b;
+  color: #ffffff;
+  border: none;
+  border-radius: 12px;
+  padding: 14px 20px;
+  font-size: 1.2rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.ghost-btn {
+  margin-top: 14px;
+  background: transparent;
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  border-radius: 10px;
+  padding: 8px 16px;
+  cursor: pointer;
+}
+
+.msg-text {
+  color: #fde68a;
+  font-weight: 600;
+}
+
+.page-box {
+  width: 100%;
+}
+
+.toolbar {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 3%;
+}
+
+.search-input {
+  width: 55%;
+  min-width: 240px;
+  padding: 10px 14px;
+  border-radius: 10px;
+  border: 1px solid #cbd5e1;
+}
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.filter-btn {
+  padding: 10px 16px;
+  border-radius: 10px;
+  border: 1px solid #2b4ed6;
+  background: #ffffff;
+  color: #2b4ed6;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.filter-btn.active {
+  background: #2b4ed6;
+  color: #ffffff;
+}
+
+.vlog-grid {
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2%;
+}
+
+.vlog-card {
+  width: 32%;
+  min-width: 260px;
+  margin-bottom: 2%;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  padding: 16px;
+  background: #ffffff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.vlog-thumb {
+  width: 100%;
+  height: 130px;
+  border-radius: 12px;
+  background: #2b4ed6;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  margin-bottom: 12px;
+  cursor: pointer;
+}
+
+.meta {
+  font-size: 0.9rem;
+  opacity: 0.85;
+  margin-top: 4px;
+}
+
+.desc {
+  margin: 10px 0 14px;
+}
+
+.small-btn {
+  background: #2b4ed6;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 14px;
+  cursor: pointer;
+}
+
+.add-vlog-layout {
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4%;
+  margin-top: 3%;
+  text-align: left;
+}
+
+.preview-box {
+  width: 44%;
+  min-width: 250px;
+  background: rgba(255, 255, 255, 0.14);
+  border-radius: 16px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.add-vlog-layout .stack-form {
+  width: 52%;
+  min-width: 250px;
+  margin-top: 0;
+}
+
+.profile-banner {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  background: #2b4ed6;
+  color: #ffffff;
+  padding: 3% 4%;
+  border-radius: 20px;
+  margin-bottom: 3%;
+}
+
+.profile-btns {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.profile-btns .dark-btn {
+  width: auto;
+  margin: 0;
+}
+
+.card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.tag {
+  background: #dbeafe;
+  color: #1e40af;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.menu-wrap {
+  position: relative;
+}
+
+.dots-btn {
+  background: transparent;
+  border: none;
+  font-size: 1.3rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.popup-menu {
+  position: absolute;
+  right: 0;
+  top: 28px;
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+  display: flex;
+  flex-direction: column;
+  z-index: 10;
+}
+
+.popup-menu button {
+  background: transparent;
+  border: none;
+  padding: 10px 16px;
+  text-align: left;
+  cursor: pointer;
+}
+
+.popup-menu .danger {
+  color: #dc2626;
+  font-weight: 600;
+}
+
+.player-box {
+  width: 100%;
+  height: 220px;
+  background: #1e293b;
+  color: #ffffff;
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.4rem;
+  font-weight: 700;
+  margin: 3% 0;
+}
+
+@media (max-width: 768px) {
+  .blue-card,
+  .wide-card,
+  .search-input,
+  .vlog-card,
+  .preview-box,
+  .add-vlog-layout .stack-form {
+    width: 100%;
+  }
+}
